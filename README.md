@@ -125,7 +125,7 @@ Choose **Run All**. The last code cell rebuilds `Hypejack.html` and opens it.
 |---|---|
 | `Hypejack.html` | The app |
 | `YouTuber_Ad_Recommender.ipynb` | Cleaning, charts, models and the code that builds the app |
-| `youtubers_data.csv` | The data |
+| `youtubers_data.csv` | The data, collected with the YouTube Data API |
 | `youtube_ad_recommender_all_in_one.py` | The first version of the project |
 
 ## Good to know
@@ -136,4 +136,8 @@ Choose **Run All**. The last code cell rebuilds `Hypejack.html` and opens it.
 - Subscriber and view counts are a snapshot, so check recent videos before you pay anyone.
 - It ranks who to approach. It does not predict sales.
 
-**Next idea:** use the YouTube Data API to add more channels, their real country and their recent views.
+## Where the data comes from
+
+I collected it myself with the [YouTube Data API](https://developers.google.com/youtube/v3), using a Google Cloud project. The file has 1,345 rows: channel name, link, subscribers, total views, category and the country it was listed under. Cleaning leaves 1,080 channels, and the app uses 1,009 of them. This project is not affiliated with YouTube or Google.
+
+**Next idea:** collect more channels, their real country and their recent views.
